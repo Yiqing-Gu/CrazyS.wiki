@@ -2,7 +2,7 @@
 
 In gazebo, there is a recording icon in the following picture.
 
-[logging tutorial.png](https://github.com/Yiqing-Gu/CrazyS/blob/master/image/logging%20tutorial.png))
+![](https://github.com/Yiqing-Gu/CrazyS/blob/master/image/logging%20tutorial.png)
 
 After clicking the button, three available formats will appear: MP4, OGV and V4L.
 
@@ -22,7 +22,7 @@ If you want to save as a logging and replay it in Gazebo,
 
 Click logging icon in the following picture.
 
-[video tutorial.png](https://github.com/Yiqing-Gu/CrazyS/blob/master/image/video%20tutorial.png)
+![](https://github.com/Yiqing-Gu/CrazyS/blob/master/image/video%20tutorial.png)
 
 Choose a saving path first. And then click the red dot in the window to start recording.
 
