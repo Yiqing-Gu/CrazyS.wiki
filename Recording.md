@@ -6,13 +6,13 @@ In gazebo, there is a recording icon in the following picture.
 
 After clicking the button, three available formats will appear: MP4, OGV and V4L.
 
-Choose a file type you want. After clicking the button, recording will start automatically and you will see the icon is twinkling.
+Choose a file type you want. After clicking the button, recording will start automatically and you will see an icon is twinkling.
 
-The camera of recording is as same as the camera in the simulation. In other words, everything will be recorded including changing the angle of view in simulation.
+The recording camera is as same as the one in the simulation. In other words, everything will be recorded including changing the angle of view in simulation.
 
-You can click twinkling icon to stop recording. After stopping, a window will pop out to let you choose saving path and recording will be saved.
+You can click the twinkling icon to stop recording. After stopping, a window will pop out to let you choose saving path and recording will be saved.
 
-Go to corresponding file path and double click to open your recording.
+Go to corresponding file path and open your recording.
 
 ***
 
