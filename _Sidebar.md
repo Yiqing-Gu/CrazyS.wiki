@@ -1,6 +1,6 @@
 1. Installation
     
-   1) [ROS installation](Installation)
+   1) [Full installation](Installation)
 
    2) [How to use](Basic-usage)
 
