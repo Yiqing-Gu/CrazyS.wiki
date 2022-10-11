@@ -4,7 +4,7 @@ In gazebo, there is a recording icon in the following picture.
 
 ![](https://z3.ax1x.com/2021/11/07/Il6pqJ.png)
 
-After clicking the button, there will be three available format: MP4, OGV and V4L.
+After clicking the button, there will be three available formats: MP4, OGV and V4L.
 
 Choose a file type you want. After clicking the button, recording will start automatically and you will see the icon is twinkling.
 
