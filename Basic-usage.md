@@ -24,7 +24,7 @@ The whole process is the following: the desired trajectory coordinates (x_r, y_r
 
 ***
 
-### 3.Something more
+### 3. Something more...
 
 There are some basic launch files where you can load the different multicopters with additional sensors. They can all be found in `~/catkin_ws/src/CrazyS/rotors_gazebo/launch`. Such scenarios are better explained in the [RotorS](https://github.com/ethz-asl/rotors_simulator) repository.
 
