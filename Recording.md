@@ -1,4 +1,4 @@
-### 1. Recording a video
+### 1. Record a video
 
 In gazebo, there is a recording icon in the following picture.
 
