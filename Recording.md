@@ -1,4 +1,4 @@
-### 1. If you want to record a video,
+### 1. Recording a video
 
 In gazebo, there is a recording icon in the following picture.
 
@@ -14,7 +14,9 @@ You can click twinkling icon to stop recording. After stopping, a window will po
 
 Go to corresponding file path and double click to open your recording.
 
-### 2. If you want to save as a logging and play it in Gazebo again in the future,
+### 2. Save & Replay
+
+If you want to save as a logging and play it in Gazebo again in the future,
 
 Click logging icon in the following picture.
 
