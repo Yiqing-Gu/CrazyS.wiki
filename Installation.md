@@ -1,3 +1,5 @@
+This section contains installation of ROS, Gazebo and CrazyS.
+
 1. Install and initialize ROS Melodic desktop full, additional ROS packages, catkin-tools, and wstool:
 
 ```console
