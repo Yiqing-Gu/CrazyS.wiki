@@ -1,6 +1,8 @@
 This section contains installation of ROS, Gazebo and CrazyS.
 
-1. Install and initialize ROS Melodic desktop full, additional ROS packages, catkin-tools, and wstool:
+### 1. ROS installation
+
+Install and initialize ROS Melodic desktop full, additional ROS packages, catkin-tools, and wstool:
 
 ```console
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -16,8 +18,9 @@ $ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
 $ sudo apt-get install python3-rosdep python3-wstool ros-noetic-ros libgoogle-glog-dev
 ```
+### 2. ROS workspace
 
-2. If you don't have ROS workspace yet you can do so by
+If you don't have ROS workspace yet you can do so by
 
 ```console
 $ mkdir -p ~/catkin_ws/src
@@ -31,7 +34,9 @@ $ git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git
 $ cd ~/catkin_ws
 ```
 
-3. Build your workspace with `python_catkin_tools` (therefore you need `python_catkin_tools`)
+### 3. Build workspace
+
+Build your workspace with `python_catkin_tools` (therefore you need `python_catkin_tools`)
 
 ```console
 $ rosdep install --from-paths src -i
@@ -40,7 +45,9 @@ $ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release -DCATKIN_ENABLE_TESTING=
 $ catkin build
 ```
 
-4. Add sourcing to your `.bashrc` file
+### 4. Source `.bashrc` file
+
+Add sourcing to your `.bashrc` file
 
 ```console
 $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
