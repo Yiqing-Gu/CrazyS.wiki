@@ -1,4 +1,4 @@
-### Q: What should I do if I could not find my ubuntu version?**
+### Q: What should I do if I could not find my ubuntu version?
 
 A: The ROS, gazebo and CrazyS cannot support all Ubuntu versions now. If there are no corresponding instruction for your ubuntu system, please use the version mentioned in the link.
 
@@ -6,7 +6,7 @@ A: The ROS, gazebo and CrazyS cannot support all Ubuntu versions now. If there a
 
 A: ROS, Gazebo and CrazyS are very sensitive to system version. They may not 100% support latest system and system upgrade may cause unknown issues or errors. Mentioned versions in the link are strongly recommended.
 
-### Q: I could not start my simulation or example simulation.**
+### Q: I could not start my simulation or example simulation.
 
 A: Now we have three possible solutions to that problem:
 
@@ -32,7 +32,7 @@ A: Now we have three possible solutions to that problem:
 
 `sudo apt upgrade`
 
-### Q: There is an error in “REST request for accessing api.ignition.org”**
+### Q: There is an error in “REST request for accessing api.ignition.org”
 
 A: Update the pre-installed Gazebo version.
 
@@ -46,6 +46,6 @@ A: Update the pre-installed Gazebo version.
 
 `sudo apt upgrade`
 
-### Q: There is an error about "Could not find a package configuration file provided by "mav_msgs"**
+### Q: There is an error about "Could not find a package configuration file provided by "mav_msgs"
 
 A: Make sure you cloned mav_comm package by using `git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git`
