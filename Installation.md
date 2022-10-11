@@ -49,3 +49,5 @@ $ source ~/.bashrc
 
 ```console
 $ cp build/rotors_gazebo_plugins/libmav_msgs.so devel/lib/
+
+Credit: [gsilano](https://github.com/gsilano/CrazyS/commits?author=gsilano)
