@@ -10,15 +10,15 @@ A: ROS, Gazebo and CrazyS are very sensitive to system version. They may not 100
 
 A: Now we have three possible solutions to that problem:
 
-1) Make sure you sourced your code:
+i) Make sure you sourced your code:
 
 `echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`
 
 `source ~/.bashrc`
 
-2) Workspace may cause some errors. By removing and building workspace again, the problem may get solved. Using Linux commands to remove workspace folder and rebuilding workspace by following creating workspace and building workspace in installation instructions for ROS, Gazebo and CrazyS.
+ii) Workspace may cause some errors. By removing and building workspace again, the problem may get solved. Using Linux commands to remove workspace folder and rebuilding workspace by following creating workspace and building workspace in installation instructions for ROS, Gazebo and CrazyS.
 
-3) It may be related to Gazebo and losing packages. Please run following commands.
+iii) It may be related to Gazebo and losing packages. Please run following commands.
 
 `sudo apt-get remove ros-melodic-gazebo* gazebo*`
 
