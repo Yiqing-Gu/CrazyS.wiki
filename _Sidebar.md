@@ -2,7 +2,7 @@
     
    1) [ROS installation](ROS)
 
-   2) [How to use](Basic usage)
+   2) [How to use](Basic-usage)
 
 2. Functions in Gazebo
    
