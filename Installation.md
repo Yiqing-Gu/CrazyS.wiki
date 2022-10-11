@@ -18,6 +18,9 @@ $ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
 $ sudo apt-get install python3-rosdep python3-wstool ros-noetic-ros libgoogle-glog-dev
 ```
+
+***
+
 ### 2. Initialize workspace
 
 If you don't have ROS workspace yet you can do so by
@@ -34,6 +37,8 @@ $ git clone -b med18_gazebo9 https://github.com/gsilano/mav_comm.git
 $ cd ~/catkin_ws
 ```
 
+***
+
 ### 3. Build workspace
 
 Build your workspace with `python_catkin_tools` (therefore you need `python_catkin_tools`)
@@ -44,6 +49,8 @@ $ rosdep update
 $ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release -DCATKIN_ENABLE_TESTING=False
 $ catkin build
 ```
+
+***
 
 ### 4. Source `.bashrc` file
 
