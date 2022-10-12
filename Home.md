@@ -1,4 +1,4 @@
-### Welcome to the CrazyS wiki
+###                                                        Welcome to the CrazyS wiki
 
 This repository is designed specifically for members of the University of Iowa CAS Lab.
 
