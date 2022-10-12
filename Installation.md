@@ -67,4 +67,6 @@ $ source ~/.bashrc
 $ cp build/rotors_gazebo_plugins/libmav_msgs.so devel/lib/
 ```
 
+***
+
 Credit: [gsilano](https://github.com/gsilano)
